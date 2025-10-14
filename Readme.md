@@ -5,13 +5,13 @@
 
 ## 📦 Features Implemented
 
-<p>- ✅ Responsive navigation bar with logo and CTA buttons</p>
-<p>- ✅ Hero section with headline, subtext, and call-to-action</P>
-<p>- ✅ Features grid with icons and descriptions</p>
-<p>- ✅ Testimonials and partner logos</p>
-<p>- ✅ Pricing section with styled cards</p>
-<p>- ✅ Footer with links and social icons</p>
-<p>- ✅ Mobile responsiveness across breakpoints</p>
+<p>✅ Responsive navigation bar with logo and CTA buttons</p>
+<p>✅ Hero section with headline, subtext, and call-to-action</P>
+<p>✅ Features grid with icons and descriptions</p>
+<p>✅ Testimonials and partner logos</p>
+<p>✅ Pricing section with styled cards</p>
+<p>✅ Footer with links and social icons</p>
+<p>✅ Mobile responsiveness across breakpoints</p>
 
 ## 🛠️ Tech Stack
 
